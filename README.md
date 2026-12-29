@@ -1,3 +1,5 @@
+> **Archived:** This earlier Lean 4 (`v4.30.0-rc2`) repository is superseded by the current paper edition's `v4.34.1` formalization at https://github.com/CrabResearch/asymmetric-eliminativism-lean4.
+
 # What disagreement settles
 
 [Is an LLM Conscious? Asymmetric Eliminativism and the Choice of a Test](https://doi.org/10.5281/zenodo.20041561)
